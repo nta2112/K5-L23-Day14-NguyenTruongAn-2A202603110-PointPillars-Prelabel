@@ -31,7 +31,7 @@ Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (l
 ![so sánh](../../d14_110/compare/s02f31.jpg)
 
 - `scripts/pp_compare.py` báo giảm 0% công sửa trên tập A.
-- Dự đoán ở mục 1 đúng hay sai? Giải thích bằng số box xóa/thêm/sửa: về chiều tác động: nghĩ rằng tăng score_thr sẽ giảm box lỗi, thực tế tăng  score_thr chỉ giảm ít box cần xóa (24 → 11 ở mức 0.4) nhưng số box bị sót tăng mạnh (3 → 27).
+- Dự đoán ở mục 1 đúng hay sai? Giải thích bằng số box xóa/thêm/sửa: về chiều tác động: nghĩ rằng tăng score_thr sẽ giảm box lỗi, thực tế tăng  score_thr chỉ giảm ít box cần xóa nhưng số box bị sót tăng mạnh.
 
 ## 4. Tập B
 
